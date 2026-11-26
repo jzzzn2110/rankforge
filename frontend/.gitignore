@@ -1,0 +1,12 @@
+# Dependencias instaladas.
+node_modules/
+
+# Archivos generados.
+dist/
+coverage/
+*.log
+
+# Configuración local de la API.
+.env
+.env.*
+!.env.example
